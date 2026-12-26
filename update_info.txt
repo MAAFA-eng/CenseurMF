@@ -3,3 +3,4 @@ url=https://github.com/MAAFA-eng/CenseurMF/releases/download/v1.1-CenseurMF/Cens
 description='برنامج مساعد لتسيير المؤسسات التربوية'
 note1= نسخة 1.0.2:  تسيير الإختبارات / تقرير العام عن تسيير المؤسسة و الإحصاء / إنشاء يدوي لإستعمال الزمن
 note2=Version 1.0.2
+absence_url=https://absence.censeurmf.workers.dev/
